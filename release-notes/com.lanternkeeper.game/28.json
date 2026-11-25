@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 28,
+ "versionName": "0.5.9",
+ "notes": {
+  "en": [
+   "Shield Knight has a new starter weapon: the Throwing Axe. One spinning axe per throw hits a ground enemy or a flying enemy. With the Knight Badge at Lv5 it evolves into the Stormforged Axe, which cuts through to a second enemy. All of its damage is physical.",
+   "The Knight no longer starts with or finds the Chain Scythe. The other heroes can still find the Chain Scythe and Reaper's Scythe as before.",
+   "All four heroes can now reach flying enemies anywhere in view with their starter weapon: one Light Staff orb, one Wind Bow arrow, the Knight's axe, or one Spirit Book ghost per attack goes for the closest flyer.",
+   "Spirit Warden: while a flying enemy is in view, one Spirit Book ghost per cast becomes an airborne spirit. The number of ghosts per cast is unchanged, so one fewer runs along the ground on those casts.",
+   "New for testers: Settings has a Test code row. A test session lets you try all four heroes with unlimited card rerolls. Nothing from a test session is saved, synced or ranked.",
+   "Top Players: eligible Google testers on 0.5.9 use the same rankings as 0.5.8. Existing scores remain in place."
+  ],
+  "vi": [
+   "Shield Knight có vũ khí khởi đầu mới: Rìu Ném. Mỗi lần ném một chiếc rìu xoay trúng một kẻ địch trên mặt đất hoặc đang bay. Có Knight Badge ở Lv5, rìu tiến hóa thành Rìu Lôi Kim và xuyên tới kẻ địch thứ hai. Toàn bộ sát thương là vật lý.",
+   "Knight không còn khởi đầu hay nhặt được Chain Scythe. Các anh hùng khác vẫn nhặt được Chain Scythe và Reaper's Scythe như trước.",
+   "Cả bốn anh hùng giờ đánh được kẻ địch bay ở bất cứ đâu trong tầm nhìn bằng vũ khí khởi đầu: mỗi đòn có một cầu Light Staff, một mũi tên Wind Bow, chiếc rìu của Knight, hoặc một hồn ma Spirit Book nhắm vào kẻ địch bay gần nhất.",
+   "Spirit Warden: khi có kẻ địch bay trong tầm nhìn, mỗi lần niệm Spirit Book có một hồn ma hóa thành linh hồn bay. Số hồn ma mỗi lần niệm không đổi, nên những lần đó có ít hơn một hồn ma chạy trên mặt đất.",
+   "Mới cho người thử nghiệm: phần Cài đặt có dòng Mã thử nghiệm. Phiên thử nghiệm cho phép chơi thử cả bốn anh hùng với lượt đổi thẻ không giới hạn. Mọi thứ trong phiên thử nghiệm đều không được lưu, đồng bộ hay xếp hạng.",
+   "Bảng xếp hạng: tài khoản Google đủ điều kiện thử nghiệm trên 0.5.9 dùng chung bảng với 0.5.8. Điểm hiện có được giữ nguyên."
+  ]
+ }
+}
