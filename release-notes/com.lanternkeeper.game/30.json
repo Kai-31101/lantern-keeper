@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 30,
+ "versionName": "0.6.1",
+ "notes": {
+  "en": [
+   "New Keepers can try Level 5 Firestorm and use their class Ultimate once during the first 20 seconds of battle.",
+   "After the trial, look for Meteor Rain, Tornado, and Firestorm as recommended choices when you level up in your first battle.",
+   "The trial has a painted countdown and a clearer Firestorm effect."
+  ],
+  "vi": [
+   "Người chơi mới có thể thử Bão Lửa cấp 5 và dùng Tuyệt kỹ của lớp nhân vật một lần trong 20 giây đầu trận.",
+   "Sau khi dùng thử, hãy tìm các thẻ gợi ý Mưa Thiên Thạch, Lốc Xoáy và Bão Lửa khi lên cấp trong trận đầu tiên.",
+   "Lượt dùng thử có khung đếm ngược theo phong cách trò chơi và hiệu ứng Bão Lửa rõ hơn."
+  ]
+ }
+}
