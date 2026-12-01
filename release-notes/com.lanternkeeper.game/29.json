@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 29,
+ "versionName": "0.6.0",
+ "notes": {
+  "en": [
+   "Continue the story after Shadow Citadel through the Valley of Extinguished Lanterns, Moon Mirror Foundry, and Eclipse Lighthouse.",
+   "Take on a three-stage Expedition, save your progress between stages, and face the Fallen Keeper.",
+   "Discover all four fusions in the Fusion Journal and complete a unique mastery challenge for each class.",
+   "Daily Dispatch shows the current modifier, the one-time daily reward, and your total cleared days.",
+   "Chapter 5 now grants its first-clear bonus only once."
+  ],
+  "vi": [
+   "Tiếp tục câu chuyện sau Thành Trì Bóng Tối qua Thung Lũng Đèn Tắt, Xưởng Gương Trăng và Hải Đăng Nhật Thực.",
+   "Tham gia Viễn Chinh ba chặng, lưu tiến độ giữa các chặng và đối đầu Người Giữ Đèn Sa Ngã.",
+   "Khám phá bốn hợp nhất trong Nhật Ký Hợp Nhất và hoàn thành thử thách thông thạo riêng của từng lớp.",
+   "Nhiệm Vụ Hằng Ngày hiển thị hiệu ứng hiện tại, phần thưởng một lần mỗi ngày và tổng số ngày đã hoàn thành.",
+   "Chương 5 chỉ trao thưởng vượt ải lần đầu một lần."
+  ]
+ }
+}
