@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 32,
+ "versionName": "0.7.1",
+ "notes": {
+  "en": [
+   "Fixed the Shop being unavailable when you are signed in but cloud save cannot connect. Purchases remain linked to your game account.",
+   "Top Players is now available to verified Google accounts, with clearer connection messages and a retry option.",
+   "Fixed Home menu button frames. Advertising remains disabled in this release."
+  ],
+  "vi": [
+   "Sửa lỗi Cửa hàng bị khóa khi đã đăng nhập nhưng bản lưu đám mây không kết nối được. Giao dịch vẫn gắn với tài khoản game của bạn.",
+   "Mở Top Players cho tài khoản Google đã xác minh, bổ sung thông báo kết nối rõ ràng và nút thử lại.",
+   "Sửa khung nút Trang chủ. Quảng cáo vẫn tắt trong phiên bản này."
+  ]
+ }
+}
