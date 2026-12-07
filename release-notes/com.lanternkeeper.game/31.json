@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 31,
+  "versionName": "0.7.0",
+  "notes": {
+    "en": [
+      "New Shop with the optional Supporter Pack: a one-time Google Play purchase that unlocks a Lantern Mage supporter outfit, a supporter Home lantern and a portrait frame.",
+      "Cosmetic only, with no gameplay advantage. Turn each item on or off in the Shop.",
+      "Restore purchases in the Shop with the same Google Play account."
+    ],
+    "vi": [
+      "Cửa hàng mới với Gói Người Ủng Hộ tùy chọn: mua một lần qua Google Play để mở trang phục Người ủng hộ cho Pháp sư đèn, đèn lồng Người ủng hộ ở Trang chủ và khung chân dung.",
+      "Chỉ để trang trí, không tăng sức mạnh. Bạn có thể bật hoặc tắt từng món trong Cửa hàng.",
+      "Khôi phục giao dịch trong Cửa hàng bằng cùng tài khoản Google Play."
+    ]
+  }
+}
+
