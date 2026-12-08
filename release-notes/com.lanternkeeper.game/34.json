@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 34,
+  "versionName": "0.7.3",
+  "notes": {
+    "en": [
+      "New optional bonus: after a run, you can choose to watch an ad to receive the run's base gold or gems again. Watching is never required, and there are no other ads.",
+      "If you close the ad before it finishes, no bonus is given. Where required by law, you can review your ad privacy choices in Settings."
+    ],
+    "vi": [
+      "Thưởng thêm tùy chọn: sau mỗi trận, bạn có thể chọn xem quảng cáo để nhận thêm một lần số vàng hoặc ngọc cơ bản của trận. Không bắt buộc xem và không có quảng cáo nào khác.",
+      "Nếu đóng quảng cáo trước khi xem hết, bạn sẽ không nhận thưởng. Ở khu vực pháp luật yêu cầu, bạn có thể xem lại lựa chọn quyền riêng tư cho quảng cáo trong Cài đặt."
+    ]
+  }
+}
