@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 33,
+  "versionName": "0.7.2",
+  "notes": {
+    "en": [
+      "Fixed the Shop button briefly showing a default style when opening Home.",
+      "Shop artwork and translated labels now load with the Home menu, without waiting for account or store updates."
+    ],
+    "vi": [
+      "Sửa lỗi nút Cửa hàng thoáng hiện kiểu mặc định khi mở Trang chủ.",
+      "Khung, biểu tượng và tên Cửa hàng nay được khởi tạo cùng menu Trang chủ, không phải chờ tài khoản hoặc cửa hàng cập nhật."
+    ]
+  }
+}
