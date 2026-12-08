@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 35,
+  "versionName": "0.7.4",
+  "notes": {
+    "en": [
+      "Clearer Top Players and Equipment screens, with improved layouts for smaller phones.",
+      "One free revive each day. In later runs, choose to watch an ad to revive. One revive per run.",
+      "Optional ad chests guarantee Rare or better gear, up to 3 per day. Odds are shown before watching.",
+      "Ranked scores stop at your first defeat; revived progress still earns rewards."
+    ],
+    "vi": [
+      "Bảng Top Players và Trang bị rõ ràng hơn, bố cục tốt hơn trên điện thoại nhỏ.",
+      "Một lần hồi sinh miễn phí mỗi ngày. Ở các trận sau, chọn xem quảng cáo để hồi sinh. Một lần mỗi trận.",
+      "Rương quảng cáo bảo đảm trang bị Hiếm trở lên, tối đa 3 rương/ngày. Tỉ lệ được hiển thị trước khi xem.",
+      "Điểm xếp hạng chốt khi thua trước hồi sinh; tiếp tục chơi vẫn nhận thưởng."
+    ]
+  }
+}
