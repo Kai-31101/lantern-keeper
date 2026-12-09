@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 38,
+  "versionName": "0.7.7",
+  "notes": {
+    "en": [
+      "New Gear tabs: Equipped, Chests and Inventory, with a clearer Back button.",
+      "Your three equipped items stay pinned above your inventory. Filter items and inspect their stats more easily.",
+      "Smoother image loading across menus and chapters, plus the latest first-launch and crowded-battle improvements. Your saved progress is preserved."
+    ],
+    "vi": [
+      "Màn Trang bị mới có ba mục: Trang bị, Rương và Kho, cùng nút Quay lại rõ hơn.",
+      "Ba món đang mặc luôn nằm riêng ở đầu Kho. Lọc vật phẩm và xem chỉ số dễ dàng hơn.",
+      "Cải thiện tải hình ảnh ở các màn và menu, kèm các sửa lỗi vào game và tối ưu trận đông quái. Giữ nguyên tiến trình đã lưu."
+    ]
+  }
+}
