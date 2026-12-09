@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 37,
+  "versionName": "0.7.6",
+  "notes": {
+    "en": [
+      "Improved first-launch sign-in handling and skill button loading.",
+      "Removed the opening skill trial: begin your journey with normal progression.",
+      "Reduced effects processing overhead in crowded late-wave battles. Your saved progress and scores are preserved."
+    ],
+    "vi": [
+      "Cải thiện xử lý đăng nhập lần đầu và tải hình nút kỹ năng.",
+      "Bỏ phần dùng thử kỹ năng đầu trận: bắt đầu hành trình với tiến trình thông thường.",
+      "Giảm tải xử lý hiệu ứng khi đông quái ở các đợt cuối. Giữ nguyên tiến trình và điểm đã lưu."
+    ]
+  }
+}
