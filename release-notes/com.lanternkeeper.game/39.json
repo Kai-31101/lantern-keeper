@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 39,
+  "versionName": "0.7.8",
+  "notes": {
+    "en": [
+      "Optimized crowded battles and late waves to reduce rendering and effect-processing load.",
+      "Clearer combat: combined damage totals, fewer overlapping health bars and reduced duplicate effects.",
+      "Your heroes, gear, saved progress and leaderboard scoring rules are unchanged."
+    ],
+    "vi": [
+      "Tối ưu các trận đông quái và đợt cao, giảm tải xử lý và hiển thị hiệu ứng.",
+      "Giao tranh dễ nhìn hơn: gộp số sát thương, giảm thanh máu chồng lấp và hiệu ứng trùng lặp.",
+      "Giữ nguyên nhân vật, trang bị, tiến trình đã lưu và cách tính điểm xếp hạng."
+    ]
+  }
+}
