@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 42,
+ "versionName": "0.8.1",
+ "notes": {
+  "en": [
+   "Take your towers to level 7 in Endless. Unlock new powers at levels 5 and 7.",
+   "Spend mana to Overcharge one tower for 15 seconds. Choose when to strike or save for your next upgrade.",
+   "Face tougher enemies and bosses after wave 20. Your progress and leaderboard scores carry over."
+  ],
+  "vi": [
+   "Nâng tháp lên cấp 7 trong chế độ Vô tận. Mở sức mạnh mới ở cấp 5 và 7.",
+   "Dùng mana để cường hóa một tháp trong 15 giây. Chọn thời điểm ra đòn hoặc dành mana cho lần nâng cấp tiếp theo.",
+   "Quái và boss mạnh hơn sau đợt 20. Tiến trình và điểm xếp hạng của bạn được giữ nguyên."
+  ]
+ }
+}
