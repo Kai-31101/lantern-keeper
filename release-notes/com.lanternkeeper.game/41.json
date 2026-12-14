@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 41,
+ "versionName": "0.8.0",
+ "notes": {
+  "en": [
+   "Optimized enemy animations, combat effects and the HUD during crowded waves.",
+   "Endless now groups nearby enemies and rebalances health, attacks and healing after wave 20.",
+   "Face stronger bosses and new formations. Your saves and all-time leaderboard stay with you.",
+   "XP is credited immediately. Fire effects have cleaner trails."
+  ],
+  "vi": [
+   "Tối ưu hoạt ảnh quái, hiệu ứng kỹ năng và giao diện chiến đấu khi có nhiều quái.",
+   "Sau đợt 20, chế độ Vô tận gộp quái ở gần nhau và điều chỉnh máu, sức tấn công cùng khả năng hồi phục.",
+   "Đối đầu boss mạnh hơn và đội hình mới. Tiến trình và bảng xếp hạng mọi thời đại được giữ nguyên.",
+   "Nhận XP ngay khi hạ quái. Đuôi cầu lửa không còn hạt vuông."
+  ]
+ }
+}
+
