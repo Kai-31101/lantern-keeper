@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 43,
+ "versionName": "0.8.2",
+ "notes": {
+  "en": [
+   "Fixed an issue where enemies could keep healing each other after a Campaign boss fell, preventing you from finishing the wave.",
+   "In Campaign, Dark Shamans and regenerating elites now appear from Chapter 4 onward.",
+   "Thank you for playing! Claim one random Epic item per account in Daily by Dec 31, 2026 at 23:59 GMT+7."
+  ],
+  "vi": [
+   "Sửa lỗi quái hồi máu cho nhau liên tục sau khi hạ boss, khiến bạn không thể hoàn tất đợt đánh trong Chiến dịch.",
+   "Trong Chiến dịch, pháp sư hồi máu và quái tinh anh tự hồi máu chỉ xuất hiện từ màn 4.",
+   "Cảm ơn bạn đã đồng hành! Nhận 1 trang bị Tím ngẫu nhiên trong mục Hằng ngày trước khi hết 31/12/2026 (giờ Việt Nam). Mỗi tài khoản nhận một lần."
+  ]
+ }
+}
