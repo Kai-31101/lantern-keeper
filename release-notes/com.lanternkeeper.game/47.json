@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 47,
+ "versionName": "0.8.6",
+ "notes": {
+  "en": [
+   "Fixed oversized text covering controls on Android. Daily Rewards and Settings titles now fit their frames.",
+   "Home, inventory and battle controls keep their layout when you change the system font size."
+  ],
+  "vi": [
+   "Sửa lỗi chữ phóng to che nút trên Android. Tiêu đề Quà hằng ngày và Cài đặt đã nằm gọn trong khung.",
+   "Màn hình chính, kho đồ và các nút trong trận giữ đúng bố cục khi bạn thay đổi cỡ chữ hệ thống."
+  ]
+ }
+}
