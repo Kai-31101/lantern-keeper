@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 45,
+ "versionName": "0.8.4",
+ "notes": {
+  "en": [
+   "Retry optional videos if loading stalls. Leaving the game while a video loads cancels playback.",
+   "Collect free gold after time away. Optional videos offer extra gold or one more card reroll after both free rerolls.",
+   "Endless gets a little harder after wave 20."
+  ],
+  "vi": [
+   "Có thể thử lại khi video nhận thưởng tải quá lâu. Rời game khi đang tải sẽ hủy yêu cầu phát.",
+   "Nhận vàng miễn phí khi quay lại. Bạn có thể xem video để nhận thêm vàng hoặc đổi thẻ thêm một lần sau hai lượt miễn phí.",
+   "Chế độ Vô tận khó hơn một chút sau đợt 20."
+  ]
+ }
+}
