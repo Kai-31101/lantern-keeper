@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 46,
+ "versionName": "0.8.5",
+ "notes": {
+  "en": [
+   "See all heroes and pets at a glance. Prices are grayed out when you need more gold or gems.",
+   "Tap Build & stats during battle to inspect your skills and equipment. Swipe upgrade cards to read more.",
+   "Choose chapters more easily in Top Players and enjoy a better fit on wide screens."
+  ],
+  "vi": [
+   "Xem các anh hùng và thú cưng ngay trên một màn hình. Nút mua chuyển xám khi thiếu vàng hoặc ngọc.",
+   "Chạm Trang bị & chỉ số trong trận để xem kỹ năng và trang bị. Vuốt thẻ nâng cấp để đọc thêm.",
+   "Chọn chương dễ hơn trong bảng xếp hạng. Cải thiện bố cục trên màn hình rộng."
+  ]
+ }
+}
