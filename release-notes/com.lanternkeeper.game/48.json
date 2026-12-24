@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 48,
+ "versionName": "0.8.7",
+ "notes": {
+  "en": [
+   "Rewarded videos now recover more reliably from loading problems. You can retry without losing your free rewards.",
+   "The revive and equipment chest buttons now show what you can earn. Browsing chests no longer loads a video."
+  ],
+  "vi": [
+   "Bạn có thể thử lại khi video nhận thưởng gặp lỗi tải mà vẫn giữ phần thưởng miễn phí.",
+   "Nút hồi sinh và mở rương trang bị hiển thị rõ phần thưởng. Game chỉ tải video cho rương khi bạn mở hộp thoại nhận thưởng."
+  ]
+ }
+}
