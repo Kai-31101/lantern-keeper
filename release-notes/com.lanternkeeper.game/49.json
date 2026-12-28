@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "package": "com.lanternkeeper.game",
+ "versionCode": 49,
+ "versionName": "0.8.8",
+ "notes": {
+  "en": [
+   "Daily and offline reward videos can now load while you review the offer.",
+   "If a video takes time to load, a reminder shows how to cancel with Back. You can try again when ready."
+  ],
+  "vi": [
+   "Video nhận quà ngày và nhân đôi vàng ngoại tuyến có thể tải trước khi bạn xem thông tin phần thưởng.",
+   "Khi video tải lâu, game sẽ nhắc bạn cách hủy bằng nút Quay lại. Bạn có thể thử lại khi muốn."
+  ]
+ }
+}
