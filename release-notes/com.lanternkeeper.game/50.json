@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 50,
+  "versionName": "0.8.9",
+  "notes": {
+    "en": [
+      "Equipment chests now show a three-minute countdown after you earn an item. Closing early does not use an attempt.",
+      "An ad may appear after every two completed battles, when you leave the results. No waiting if it is not ready."
+    ],
+    "vi": [
+      "Rương trang bị đếm ngược ba phút sau khi nhận vật phẩm. Đóng video sớm không mất lượt.",
+      "Sau mỗi hai trận hoàn tất, quảng cáo có thể xuất hiện khi rời bảng kết quả. Bạn không phải chờ nếu quảng cáo chưa sẵn sàng."
+    ]
+  }
+}
