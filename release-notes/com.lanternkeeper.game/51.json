@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 51,
+  "versionName": "0.8.10",
+  "notes": {
+    "en": [
+      "Battle break ads can recover after a slow connection or a missed response. If an ad is not ready, keep playing without waiting.",
+      "Improved the return to the game after closing an ad. Reward videos still take priority."
+    ],
+    "vi": [
+      "Quảng cáo giữa các trận có thể tự phục hồi khi mạng chậm hoặc bị mất phản hồi. Nếu quảng cáo chưa sẵn sàng, bạn chơi tiếp ngay.",
+      "Cải thiện thao tác trở lại game sau khi đóng quảng cáo. Video nhận thưởng vẫn được ưu tiên."
+    ]
+  }
+}
