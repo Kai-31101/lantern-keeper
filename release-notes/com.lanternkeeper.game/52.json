@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "package": "com.lanternkeeper.game",
+  "versionCode": 52,
+  "versionName": "0.8.11",
+  "notes": {
+    "en": ["Skill buttons now respond across the whole icon and level label. Quick follow-up taps can register just before cooldown ends.","Larger battle and pause text, clearer Home controls and touch-friendly skill hints."],
+    "vi": ["Chạm vào biểu tượng hoặc cấp kỹ năng để thi triển. Game ghi nhận cả thao tác chạm ngay trước khi hết hồi chiêu.","Chữ trong trận và khi tạm dừng lớn hơn. Nút ở màn hình chính dễ nhìn hơn và gợi ý kỹ năng phù hợp với màn hình cảm ứng."]
+  }
+}
